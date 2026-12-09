@@ -4,12 +4,12 @@
     <!-- Pagine Principali -->
     <url>
         <loc>https://aimolab-admin.github.io/aimolab/</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <priority>1.00</priority>
     </url>
     <url>
         <loc>https://aimolab-admin.github.io/aimolab/articoli.html</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <priority>0.90</priority>
     </url>
     <url>
@@ -41,18 +41,18 @@
     <!-- Articoli SEO & Guide -->
     <url>
         <loc>https://aimolab-admin.github.io/aimolab/articoli/guida-emergent-ai-creare-app.html</loc>
-        <lastmod>2026-09-19</lastmod>
-        <priority>0.85</priority>
+        <lastmod>2026-12-09</lastmod>
+        <priority>0.90</priority>
     </url>
     <url>
         <loc>https://aimolab-admin.github.io/aimolab/articoli/emergent-ai-vs-bolt-vs-lovable.html</loc>
-        <lastmod>2026-09-19</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <priority>0.85</priority>
     </url>
     <url>
         <loc>https://aimolab-admin.github.io/aimolab/articoli/canali-faceless-ai-tiktok-shorts.html</loc>
         <lastmod>2026-09-19</lastmod>
-        <priority>0.85</priority>
+        <priority>0.80</priority>
     </url>
     <url>
         <loc>https://aimolab-admin.github.io/aimolab/articoli/50-migliori-prompt-chatgpt.html</loc>
